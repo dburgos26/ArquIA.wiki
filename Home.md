@@ -5,8 +5,9 @@ Welcome to the ArquIA wiki!
 ## Índice 
 
 - [[Configuraciones iniciales]]
+- [[Historial de versiones]]
 - [[Definición de funcionalidades]]
 - [[Diseño final]]
-- [[Historial de versiones]]
+- [[Backlog y línea de tiempo]]
 
  
