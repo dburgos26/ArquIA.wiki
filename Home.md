@@ -5,4 +5,5 @@ Welcome to the ArquIA wiki!
 ## Índice 
 
 - [[Configuraciones iniciales]]
+- [[Historial de versiones]]
  
