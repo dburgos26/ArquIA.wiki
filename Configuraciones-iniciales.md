@@ -17,10 +17,51 @@ Una vez habilitadas estas APIs, se debe crear una cuenta de servicio con los sig
 
 Luego, descarga la clave de la cuenta de servicio en formato .json y tenla disponible para los siguientes pasos.
 
+Por último, es posible utilizar Gemini como modelo de lenguaje (LLM) en el proyecto. En este caso, recomendamos contactar desde el inicio con el equipo de cuotas de GCP para solicitar un aumento en el siguiente límite:  
+
+> _Generate content requests per minute per project per base model per minute per region per base_model_  
+
 ## Versión antigua 
 
 <>
 
 ## Versión nueva
 
-<>
+En esta versión se utiliza un front en React y un back en FastAPI.  
+
+### Back  
+
+Inicialmente, en la carpeta `back`, es necesario completar el archivo de variables de entorno `.env.development`. A continuación, se presenta un ejemplo con tres grupos de variables necesarias:  
+
+- Información del proyecto de GCP y la clave de la cuenta de servicio  
+- Configuración de Langsmith para visualizar el flujo del grafo y el consumo  
+- API Key de OpenAI para el uso del modelo   
+
+Para ejecutar el backend con FastAPI, sigue estos pasos:  
+
+1. Crear un entorno virtual (opcional, pero recomendado)  
+   ```bash
+   python -m venv env
+   source env/bin/activate  # En Windows: env\Scripts\activate
+   ```
+1. Instalar las dependencias
+   ```bash
+   pip install -r requirements.txt
+   ```
+1. Ejecutar el backend
+   ```bash
+   uvicorn main:app --reload
+   ```
+
+### Front
+
+Para ejecutar el front solo es necesario ir a la carpeta `front` y ejecutar los siguientes comandos
+
+```bash
+npm install
+npm run dev
+```
+
+
+
+
