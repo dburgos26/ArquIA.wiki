@@ -61,7 +61,7 @@ langchain-text-splitters
 typing-extensions
 pydantic
 ```
-Luego corre el comando para instalarlas:
+Luego correr el comando para instalarlas:
 
 ```bash
 pip install -r requirements.txt
