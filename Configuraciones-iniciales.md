@@ -61,6 +61,8 @@ langchain-text-splitters
 typing-extensions
 pydantic
 ```
+
+NOTA si falta alguna dependencia que no este en la lista anterior se puede instalar con el comando `pip install <dependencia>`
 Luego correr el comando para instalarlas:
 
 ```bash
