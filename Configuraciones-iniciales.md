@@ -46,7 +46,7 @@ python3 -m venv env
 
 **3. Instalar las dependencias:**
 
-Crear un archivo 'requirements.txt' y agregar las siguientes dependencias:
+Crear un archivo `requirements.txt` y agregar las siguientes dependencias:
 
 ```bash
 langchain-google-vertexai
