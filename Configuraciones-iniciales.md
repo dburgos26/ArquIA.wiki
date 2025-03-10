@@ -23,7 +23,7 @@ Por último, es posible utilizar Gemini como modelo de lenguaje (LLM) en el proy
 
 ## Versión antigua 
 
-Backend
+### Backend
 
 Para la ejecución del grafo se pueden seguir los siguientes pasos:
 
@@ -72,7 +72,13 @@ NOTA: El comando python puede variar según la versión (python o python3)
 
 **4. Configurar credenciales Google Cloud Platform:**
 
-Para este paso seguir las misma instrucciones descritas anteriormente
+Para este paso seguir las misma instrucciones descritas anteriormente,descargar la service account key file (.json) y configurar la variable de ambiente
+
+export GOOGLE_APPLICATION_CREDENTIALS="/path-to-your-service-account-key.json"
+
+### Front
+
+
 
 ## Versión nueva
 
