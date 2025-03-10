@@ -23,7 +23,50 @@ Por último, es posible utilizar Gemini como modelo de lenguaje (LLM) en el proy
 
 ## Versión antigua 
 
-<>
+Backend
+
+Para la ejecución del grafo se pueden seguir los siguientes pasos:
+
+1. Clonar el repositorio:
+
+```bash
+https://github.com/dburgos26/ArquIA.git
+```
+Y dirigirte a la carpeta del proyecto:
+
+```bash
+cd/ArquIA/Old
+```
+
+2. Configurar el ambiente virtual de Python:
+
+```bash
+python3 -m venv env
+```
+
+3. Instalar las dependencias:
+
+Crear un archivo 'requirements.txt' y agregar las siguientes dependencias:
+
+```bash
+langchain-google-vertexai
+langchain-core
+langgraph
+google-cloud-aiplatform
+google-cloud-storage
+google-cloud-dialogflow-cx
+langchain-community
+langchain-openai
+langchain-text-splitters
+typing-extensions
+pydantic
+```
+Luego corre el comando para instalarlas:
+
+```bash
+pip install -r requirements.txt
+```
+NOTA: El comando python puede variar según la versión (python o python3)
 
 ## Versión nueva
 
