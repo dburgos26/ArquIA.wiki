@@ -68,6 +68,10 @@ pip install -r requirements.txt
 ```
 NOTA: El comando python puede variar según la versión (python o python3)
 
+4. Configurar credenciales Google Cloud Platform
+
+Para este paso seguir las misma instrucciones descritas anteriormente
+
 ## Versión nueva
 
 En esta versión se utiliza un front en React y un back en FastAPI.  
