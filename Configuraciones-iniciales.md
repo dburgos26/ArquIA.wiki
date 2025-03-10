@@ -72,7 +72,7 @@ NOTA: El comando python puede variar según la versión (python o python3)
 
 **4. Configurar credenciales Google Cloud Platform:**
 
-Para este paso seguir las misma instrucciones descritas anteriormente,descargar la service account key file (.json) y configurar la variable de ambiente
+Para este paso seguir las misma instrucciones descritas anteriormente,descargar la service account key file (.json) y configurar la variable de ambiente:
 
 ```bash
 export GOOGLE_APPLICATION_CREDENTIALS="/path-to-your-service-account-key.json"
