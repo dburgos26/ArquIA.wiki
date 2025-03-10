@@ -27,7 +27,7 @@ Backend
 
 Para la ejecución del grafo se pueden seguir los siguientes pasos:
 
-1. Clonar el repositorio:
+**1. Clonar el repositorio:**
 
 ```bash
 https://github.com/dburgos26/ArquIA.git
@@ -38,13 +38,13 @@ Y dirigirte a la carpeta del proyecto:
 cd/ArquIA/Old
 ```
 
-2. Configurar el ambiente virtual de Python:
+**2. Configurar el ambiente virtual de Python:**
 
 ```bash
 python3 -m venv env
 ```
 
-3. Instalar las dependencias:
+**3. Instalar las dependencias:**
 
 Crear un archivo 'requirements.txt' y agregar las siguientes dependencias:
 
@@ -68,7 +68,7 @@ pip install -r requirements.txt
 ```
 NOTA: El comando python puede variar según la versión (python o python3)
 
-4. Configurar credenciales Google Cloud Platform
+**4. Configurar credenciales Google Cloud Platform:**
 
 Para este paso seguir las misma instrucciones descritas anteriormente
 
