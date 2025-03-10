@@ -80,7 +80,11 @@ export GOOGLE_APPLICATION_CREDENTIALS="/path-to-your-service-account-key.json"
 
 ### Front
 
+Para ejecutar el front simplemente se ejecuta el comando para correr la UI:
 
+```bash
+streamlit run graph_ui.py
+```
 
 ## Versión nueva
 
