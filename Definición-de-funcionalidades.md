@@ -1,6 +1,6 @@
 La tabla presentada describe las principales funcionalidades del chatbot diseñado para asistir a arquitectos de software en la generación, análisis y optimización de arquitecturas. Cada funcionalidad está organizada en tres columnas que permiten entender su propósito y aplicación. La primera columna, Funcionalidad, define la capacidad específica del chatbot, abarcando desde responder preguntas teóricas hasta realizar análisis avanzados de diagramas y sugerencias arquitectónicas. La segunda columna, Ejemplo, proporciona una consulta típica que un usuario podría hacerle al chatbot, formulada en lenguaje natural para ilustrar cómo se llevaría a cabo la interacción. Finalmente, la tercera columna, Respuesta esperada, explica el resultado que debería generar el chatbot en función de la solicitud, asegurando que la información entregada sea precisa, útil y alineada con las mejores prácticas en arquitectura de software.
 
-A continuación se presenta la tabla con algunas de las funcionalidades de la herramienta
+A continuación se presenta la tabla con algunas de las funcionalidades de la herramienta:
 
 
 | Funcionalidad                           | Ejemplo                                                                                                      | Respuesta esperada                                                                                                                                                                                                                                                                   |
