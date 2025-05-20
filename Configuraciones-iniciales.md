@@ -60,6 +60,13 @@ langchain-openai
 langchain-text-splitters
 typing-extensions
 pydantic
+streamlit
+wikipedia
+ipython
+python-multipart
+unstructured
+chromadb
+langgraph-checkpoint-postgres
 ```
 
 NOTA si falta alguna dependencia que no este en la lista anterior se puede instalar con el comando `pip install <dependencia>`
